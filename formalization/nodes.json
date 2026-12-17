@@ -1,0 +1,263 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:rowen-2026-total-axial-orthogonality:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "2a4de162f9b9084f76bb55c133ad766276d7986e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2a4de162f9b9084f76bb55c133ad766276d7986e/D5/S3/QuadraticForms/RowenTotalAxialOrthogonality.lean#L396"
+      },
+      "lineage": "collected:rowen-2026-total-axial-orthogonality:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "rowen-2026-total-axial-orthogonality",
+      "scope": "in_scope",
+      "statement": "With $S=\\{0,1,2,3\\}$ and $X=\\{a,b,c\\}$, the algebra in\n\\eqref{eq:product} is primitive axial, satisfies the three basic fusion\nrules, and has $A^\\perp=A$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Simple axial algebras with total canonical orthogonality for Louis Halle Rowen's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "rowen-2026-total-axial-orthogonality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:rowen-2026-total-axial-orthogonality:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2a4de162f9b9084f76bb55c133ad766276d7986e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2a4de162f9b9084f76bb55c133ad766276d7986e/D5/S3/QuadraticForms/RowenTotalAxialOrthogonality.lean#L396"
+      },
+      "lineage": "collected:rowen-2026-total-axial-orthogonality:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "rowen-2026-total-axial-orthogonality",
+      "scope": "in_scope",
+      "statement": "The algebra in \\eqref{eq:product} is simple. Its axial radical $R(A;X)$,\nthe largest ideal containing none of the axes in $X$, is zero, whereas\n$A^\\perp=A$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Simple axial algebras with total canonical orthogonality for Louis Halle Rowen's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "rowen-2026-total-axial-orthogonality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:rowen-2026-total-axial-orthogonality:2:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "2a4de162f9b9084f76bb55c133ad766276d7986e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2a4de162f9b9084f76bb55c133ad766276d7986e/D5/S3/QuadraticForms/RowenTotalAxialOrthogonality.lean#L396"
+      },
+      "lineage": "collected:rowen-2026-total-axial-orthogonality:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "rowen-2026-total-axial-orthogonality",
+      "scope": "in_scope",
+      "statement": "Let $k,\\ell$ be distinct elements of $K\\setminus\\{0,1\\}$ with $2\\ell\\ne1$.\nOn a basis of idempotents $a,b,c$, define a commutative algebra by\n\\[\nab=k(a+b),\\qquad ac=k(a+c),\\qquad bc=\\ell(b+c).\n\\]\nWith $S=\\{0,1,k,\\ell\\}$ and $X=\\{a,b,c\\}$, this algebra is simple,\nis primitive axial with the three basic fusion rules, and has $A^\\perp=A$.\nSuch parameters exist whenever $|K|\\ge4$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Simple axial algebras with total canonical orthogonality for Louis Halle Rowen's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "rowen-2026-total-axial-orthogonality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:rowen-2026-total-axial-orthogonality:2:s4",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "2a4de162f9b9084f76bb55c133ad766276d7986e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2a4de162f9b9084f76bb55c133ad766276d7986e/D5/S3/QuadraticForms/RowenTotalAxialOrthogonality.lean#L396"
+      },
+      "lineage": "collected:rowen-2026-total-axial-orthogonality:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "rowen-2026-total-axial-orthogonality",
+      "scope": "in_scope",
+      "statement": "No nonzero axial algebra over any field of dimension at most two has\ntotal canonical orthogonality.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Simple axial algebras with total canonical orthogonality for Louis Halle Rowen's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "rowen-2026-total-axial-orthogonality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:rowen-2026-total-axial-orthogonality:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2a4de162f9b9084f76bb55c133ad766276d7986e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2a4de162f9b9084f76bb55c133ad766276d7986e/D5/S3/QuadraticForms/RowenTotalAxialOrthogonality.lean#L396"
+      },
+      "lineage": "collected:rowen-2026-total-axial-orthogonality:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "rowen-2026-total-axial-orthogonality",
+      "scope": "in_scope",
+      "statement": "For the family in Theorem~\\ref{thm:family}, $Z(A;X)$ is an ideal exactly\nwhen $1-j-2h^2\\ne0$, with $h=k/(k-1)$ and $j=\\ell/(\\ell-1)$. Over\n$\\mathbb Q$, $k=2$, $\\ell=7/8$ gives $Z(A;X)=\\mathbb Q(4a+b+c)$,\nwhich fails to be an ideal.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Simple axial algebras with total canonical orthogonality for Louis Halle Rowen's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "rowen-2026-total-axial-orthogonality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:rowen-2026-total-axial-orthogonality:2:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2a4de162f9b9084f76bb55c133ad766276d7986e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2a4de162f9b9084f76bb55c133ad766276d7986e/D5/S3/QuadraticForms/RowenTotalAxialOrthogonality.lean#L396"
+      },
+      "lineage": "collected:rowen-2026-total-axial-orthogonality:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "rowen-2026-total-axial-orthogonality",
+      "scope": "in_scope",
+      "statement": "For a simple primitive axial algebra over a field, either every generating\naxis is anisotropic or the canonical relation is total. In each simple\nexample above, $R(A;X)=R(A)=0$, where $R(A)$ is Rowen's full axial radical.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Simple axial algebras with total canonical orthogonality for Louis Halle Rowen's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "rowen-2026-total-axial-orthogonality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "contributor": null,
+      "identity": "collected:rowen-2026-total-axial-orthogonality:2:s7",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2a4de162f9b9084f76bb55c133ad766276d7986e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2a4de162f9b9084f76bb55c133ad766276d7986e/D5/S3/QuadraticForms/RowenTotalAxialOrthogonality.lean#L396"
+      },
+      "lineage": "collected:rowen-2026-total-axial-orthogonality:s7",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "rowen-2026-total-axial-orthogonality",
+      "scope": "in_scope",
+      "statement": "If rule~(3) in Rowen's Remark~2.3 is read only for\n$\\rho\\notin\\{0,1\\}$, rules~(2) and~(3) alone do not imply rule~(1)\nin the primitive case, as asked in Remark~2.5.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Simple axial algebras with total canonical orthogonality for Louis Halle Rowen's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "rowen-2026-total-axial-orthogonality"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 68588,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "d7ecb7cda5066a720ec285c6184074ea28e9b5f42c0a32ec69c55b4d83286416",
+      "sha256": "d7ecb7cda5066a720ec285c6184074ea28e9b5f42c0a32ec69c55b4d83286416"
+    },
+    "source": {
+      "bytes": 8970,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "4a1ec8d036ca6678023c49583c52f6133533c5bf7506cbe182c65ff24920196f",
+      "sha256": "4a1ec8d036ca6678023c49583c52f6133533c5bf7506cbe182c65ff24920196f"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Question 5.1(3) of Louis Halle Rowen's The axial radical (arXiv:2611.29405v1, 22 November 2026) by constructing simple three-dimensional primitive axial algebras in which orthogonality at two axes forces the canonical relation to be total. The construction works over every field with at least four elements under the stated eigenspace definitions, and dimension three is minimal over each such field. Over the rationals, one member has a nonzero skeletal subspace that fails to be an ideal.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "2a4de162f9b9084f76bb55c133ad766276d7986e",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/2a4de162f9b9084f76bb55c133ad766276d7986e/D5/S3/QuadraticForms/RowenTotalAxialOrthogonality.lean#L396"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 68588,
+      "sha256": "d7ecb7cda5066a720ec285c6184074ea28e9b5f42c0a32ec69c55b4d83286416",
+      "url": "/api/v1/collected-papers/rowen-2026-total-axial-orthogonality/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-17T10:29:39.773641536Z",
+    "record": "rowen-2026-total-axial-orthogonality",
+    "repository_name": "10.5281-zenodo.25306445-simple-axial-algebras-with-total-canonical-orthogonality-for-louis-halle",
+    "source": {
+      "bytes": 8970,
+      "sha256": "4a1ec8d036ca6678023c49583c52f6133533c5bf7506cbe182c65ff24920196f",
+      "url": "/api/v1/collected-papers/rowen-2026-total-axial-orthogonality/files/source?version=2"
+    },
+    "title": "Simple axial algebras with total canonical orthogonality for Louis Halle Rowen's question",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-17T10:29:39.773641536Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "rowen-2026-total-axial-orthogonality"
+  }
+}
