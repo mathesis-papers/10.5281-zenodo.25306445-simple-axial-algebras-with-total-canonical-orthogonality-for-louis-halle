@@ -5,13 +5,15 @@
 We answer Question 5.1(3) of Louis Halle Rowen's The axial radical (arXiv:2611.29405v1, 22 November 2026) by constructing simple three-dimensional primitive axial algebras in which orthogonality at two axes forces the canonical relation to be total. The construction works over every field with at least four elements under the stated eigenspace definitions, and dimension three is minimal over each such field. Over the rationals, one member has a nonzero skeletal subspace that fails to be an ideal.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25306446](https://doi.org/10.5281/zenodo.25306446)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25306445](https://doi.org/10.5281/zenodo.25306445)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [rowen-2026-total-axial-orthogonality](https://mathesis-omega-research.apps.chrono-ai.fun/papers/rowen-2026-total-axial-orthogonality?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Simple axial algebras with total canonical orthogonality for Louis Halle Rowen's question. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/rowen-2026-total-axial-orthogonality?version=2
+Haobo Ma, Wenlin Zhang (2026). Simple axial algebras with total canonical orthogonality for Louis Halle Rowen's question. Mathesis, version 2. https://doi.org/10.5281/zenodo.25306446
 
 ## Statement progress
 
